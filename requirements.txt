@@ -1,0 +1,14 @@
+aiogram>=3.15.0
+httpx
+beautifulsoup4
+langgraph
+langgraph-checkpoint-sqlite
+langchain-openai
+langchain-core
+aiosqlite
+apscheduler
+pydantic>=2.9.0
+python-dotenv
+pypdf
+python-docx
+fpdf2

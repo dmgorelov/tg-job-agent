@@ -1,0 +1,31 @@
+# Секреты и конфигурация окружения
+.env
+*.env
+!.env.example
+
+# Базы данных, логи и личные файлы пользователей
+data/
+logs/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Виртуальное окружение и кэш Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Временные файлы и IDE
+.vscode/
+.idea/
+*.tmp
+_fix_*.py
+_step*.py
+_part*.py
+_clean*.py
+_diag*.py
